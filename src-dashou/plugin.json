@@ -65,7 +65,7 @@
       "window": "main"
     }
   ],
-  "engines": { "daShou": "1.8.0" },
+  "engines": { "daShou": "2.6.1" },
   "capabilities": [
     {
       "identifier": "main-ui",
